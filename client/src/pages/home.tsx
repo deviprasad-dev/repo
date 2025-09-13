@@ -11,6 +11,7 @@ import { AuthButton } from "@/components/auth-button";
 import { CategoryCard } from "@/components/category-card";
 import { HeroSection } from "@/components/hero-section";
 import { Footer } from "@/components/footer";
+import { Link } from "wouter";
 import { 
   Moon, 
   Notebook, 
@@ -108,9 +109,11 @@ export default function Home() {
             <div className="w-10 h-10 bg-gradient-to-br from-indigo-500 to-purple-600 rounded-full flex items-center justify-center animate-pulse-glow">
               <Moon className="w-6 h-6" />
             </div>
-            <h1 className="text-2xl font-bold bg-gradient-to-r from-indigo-400 to-purple-400 bg-clip-text text-transparent">
-              Nocturne
-            </h1>
+            <Link href="/nocturne">
+              <h1 className="text-2xl font-bold bg-gradient-to-r from-indigo-400 to-purple-400 bg-clip-text text-transparent hover:text-white cursor-pointer">
+                Nocturne
+              </h1>
+            </Link>
           </div>
           
           <AuthButton user={user} onLogin={handleLogin} onLogout={handleLogout} />

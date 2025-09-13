@@ -11,11 +11,13 @@ import NightCircles from "@/pages/night-circles";
 import MidnightCafe from "@/pages/midnight-cafe";
 import MusicMood from "@/pages/music-mood";
 import NotFound from "@/pages/not-found";
+import Nocturne from "@/pages/Nocturne";
 
 function Router() {
   return (
     <Switch>
       <Route path="/" component={Home} />
+      <Route path="/nocturne" component={Nocturne} />
       <Route path="/diaries" component={Diaries} />
       <Route path="/whispers" component={Whispers} />
       <Route path="/mind-maze" component={MindMaze} />
